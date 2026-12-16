@@ -1,0 +1,39 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: "Idempotent raw landing tables populated by Python incremental ingestion scripts."
+    tables:
+      - name: usgs_earthquakes
+        description: "Raw USGS GeoJSON earthquake events within the Philippines bounding box."
+        loaded_at_field: ingested_at_utc
+        freshness:
+          warn_after: { count: 24, period: hour }
+          error_after: { count: 48, period: hour }
+        columns:
+          - name: event_id
+            tests:
+              - unique
+              - not_null
+
+      - name: open_meteo_weather
+        description: "Raw Open-Meteo daily precipitation, wind gusts, and temperature across 83 Philippine provincial units."
+        loaded_at_field: ingested_at_utc
+        freshness:
+          warn_after: { count: 24, period: hour }
+          error_after: { count: 48, period: hour }
+        columns:
+          - name: location_id
+            tests:
+              - not_null
+          - name: weather_date
+            tests:
+              - not_null
+
+      - name: pipeline_watermarks
+        description: "Pipeline bookmark and heartbeat tracking table."
+        loaded_at_field: last_run_at_utc
+        freshness:
+          warn_after: { count: 24, period: hour }
+          error_after: { count: 48, period: hour }

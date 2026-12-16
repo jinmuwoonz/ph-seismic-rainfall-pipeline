@@ -1,0 +1,30 @@
+name: "ph_seismic_rainfall"
+version: "1.0.0"
+config-version: 2
+
+profile: "ph_seismic_rainfall"
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  ph_seismic_rainfall:
+    +schema: staging
+    +quote_columns: false
+
+models:
+  ph_seismic_rainfall:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table

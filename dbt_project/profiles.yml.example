@@ -1,0 +1,16 @@
+# Safe template for dbt-postgres using environment variables (never hardcode passwords here).
+# Load .env before running dbt, or set these variables in GitHub Actions Secrets.
+ph_seismic_rainfall:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('SUPABASE_DB_HOST') }}"
+      port: "{{ env_var('SUPABASE_DB_PORT', '5432') | int }}"
+      user: "{{ env_var('SUPABASE_DB_USER') }}"
+      password: "{{ env_var('SUPABASE_DB_PASSWORD') }}"
+      dbname: "{{ env_var('SUPABASE_DB_NAME', 'postgres') }}"
+      schema: staging
+      sslmode: "{{ env_var('SUPABASE_DB_SSLMODE', 'require') }}"
+      threads: 2
+      keepalives_idle: 0

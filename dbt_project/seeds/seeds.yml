@@ -1,0 +1,61 @@
+version: 2
+
+seeds:
+  - name: ph_locations
+    description: >
+      Official PSA 2024 Census of Population rolled up into 83 provincial units
+      (82 provinces + Metro Manila NCR), paired with verified WGS84 coordinates
+      from GeoNames PH.zip (CC-BY 4.0) via geoname_id. Covers 100% of the
+      112,325,293 national household population. Generated reproducibly by
+      src/build_locations_seed.py.
+    config:
+      column_types:
+        location_id: varchar(50)
+        geoname_id: integer
+        city: varchar(100)
+        province: varchar(100)
+        region: varchar(120)
+        area_type: varchar(50)
+        latitude: numeric(9,6)
+        longitude: numeric(9,6)
+        population: integer
+        population_year: integer
+    columns:
+      - name: location_id
+        tests:
+          - unique
+          - not_null
+      - name: geoname_id
+        tests:
+          - unique
+          - not_null
+      - name: city
+        tests:
+          - not_null
+      - name: province
+        tests:
+          - not_null
+      - name: region
+        tests:
+          - not_null
+      - name: area_type
+        tests:
+          - not_null
+          - accepted_values:
+              values:
+                - "Province"
+                - "Province + HUC Combined"
+                - "Province + Special Area Combined"
+                - "NCR Combined"
+      - name: latitude
+        tests:
+          - not_null
+      - name: longitude
+        tests:
+          - not_null
+      - name: population
+        tests:
+          - not_null
+      - name: population_year
+        tests:
+          - not_null

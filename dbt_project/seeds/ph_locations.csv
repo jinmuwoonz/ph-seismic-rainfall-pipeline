@@ -1,0 +1,84 @@
+location_id,geoname_id,city,province,region,area_type,latitude,longitude,population,population_year
+NCR_METRO_MANILA,1701668,Manila,Metro Manila,National Capital Region (NCR),NCR Combined,14.604200,120.982200,13898189,2024
+CAR_ABRA,1727214,Bangued,Abra,Cordillera Administrative Region (CAR),Province,17.608330,120.638060,246214,2024
+CAR_APAYAO,1709886,Kabugao,Apayao,Cordillera Administrative Region (CAR),Province,18.016980,121.181730,126382,2024
+CAR_BENGUET,1728930,Baguio,Benguet,Cordillera Administrative Region (CAR),Province + HUC Combined,16.416390,120.593060,837248,2024
+CAR_IFUGAO,1708130,Lagawe,Ifugao,Cordillera Administrative Region (CAR),Province,16.799970,121.119240,208509,2024
+CAR_KALINGA,8031389,Tabuk,Kalinga,Cordillera Administrative Region (CAR),Province,17.414560,121.441570,235202,2024
+CAR_MOUNTAIN_PROVINCE,1723983,Bontoc,Mountain Province,Cordillera Administrative Region (CAR),Province,17.087310,120.976850,149353,2024
+R01_ILOCOS_NORTE,1707404,Laoag,Ilocos Norte,Region I (Ilocos Region),Province,18.197800,120.595700,617096,2024
+R01_ILOCOS_SUR,1679980,Vigan,Ilocos Sur,Region I (Ilocos Region),Province,17.574720,120.386940,709215,2024
+R01_LA_UNION,1690033,San Fernando,La Union,Region I (Ilocos Region),Province,16.615910,120.316630,823442,2024
+R01_PANGASINAN,1706188,Lingayen,Pangasinan,Region I (Ilocos Region),Province,16.021820,120.231940,3184861,2024
+R02_BATANES,1726449,Basco,Batanes,Region II (Cagayan Valley),Province,20.448650,121.970170,18595,2024
+R02_CAGAYAN,1680932,Tuguegarao,Cagayan,Region II (Cagayan Valley),Province,17.615770,121.722850,1281823,2024
+R02_ISABELA,1711146,Ilagan,Isabela,Region II (Cagayan Valley),Province,17.148540,121.889240,1730842,2024
+R02_NUEVA_VIZCAYA,1725729,Bayombong,Nueva Vizcaya,Region II (Cagayan Valley),Province,16.481200,121.149700,528039,2024
+R02_QUIRINO,1721777,Cabarroguis,Quirino,Region II (Cagayan Valley),Province,16.511050,121.521180,210616,2024
+R03_AURORA,1728264,Baler,Aurora,Region III (Central Luzon),Province,15.758900,121.560700,239990,2024
+R03_BATAAN,1728523,Balanga,Bataan,Region III (Central Luzon),Province,14.676110,120.536110,887772,2024
+R03_BULACAN,1702540,Malolos,Bulacan,Region III (Central Luzon),Province,14.844300,120.810390,3870674,2024
+R03_NUEVA_ECIJA,1696165,Palayan,Nueva Ecija,Region III (Central Luzon),Province,15.541500,121.084800,2393234,2024
+R03_PAMPANGA,1690039,San Fernando,Pampanga,Region III (Central Luzon),Province + HUC Combined,15.034250,120.684450,3061292,2024
+R03_TARLAC,1682812,Tarlac City,Tarlac,Region III (Central Luzon),Province,15.480170,120.597940,1564206,2024
+R03_ZAMBALES,1711437,Iba,Zambales,Region III (Central Luzon),Province + HUC Combined,15.327600,119.978000,944371,2024
+R4A_BATANGAS,1726280,Batangas City,Batangas,Region IV-A (CALABARZON),Province,13.756700,121.058400,2990129,2024
+R4A_CAVITE,1681339,Trece Martires,Cavite,Region IV-A (CALABARZON),Province,14.283230,120.867660,4549557,2024
+R4A_LAGUNA,1688253,Santa Cruz,Laguna,Region IV-A (CALABARZON),Province,14.281400,121.416100,3677666,2024
+R4A_QUEZON,1705357,Lucena,Quezon,Region IV-A (CALABARZON),Province + HUC Combined,13.931390,121.617220,2256194,2024
+R4A_RIZAL,1730501,Antipolo,Rizal,Region IV-A (CALABARZON),Province,14.625780,121.122510,3406109,2024
+R4B_MARINDUQUE,1724576,Boac,Marinduque,MIMAROPA Region,Province,13.446300,121.840000,226266,2024
+R4B_OCCIDENTAL_MINDORO,1702263,Mamburao,Occidental Mindoro,MIMAROPA Region,Province,13.223300,120.596000,506821,2024
+R4B_ORIENTAL_MINDORO,1720561,Calapan,Oriental Mindoro,MIMAROPA Region,Province,13.411700,121.180300,917852,2024
+R4B_PALAWAN,1692685,Puerto Princesa,Palawan,MIMAROPA Region,Province + HUC Combined,9.739170,118.735280,1277330,2024
+R4B_ROMBLON,1691538,Romblon,Romblon,MIMAROPA Region,Province,12.575130,122.270810,301921,2024
+R05_ALBAY,1706889,Legazpi,Albay,Region V (Bicol Region),Province,13.141250,123.740730,1377632,2024
+R05_CAMARINES_NORTE,1716287,Daet,Camarines Norte,Region V (Bicol Region),Province,14.112200,122.955300,602472,2024
+R05_CAMARINES_SUR,1693794,Pili,Camarines Sur,Region V (Bicol Region),Province,13.550070,123.277630,2059537,2024
+R05_CATANDUANES,1679802,Virac,Catanduanes,Region V (Bicol Region),Province,13.584800,124.237400,260700,2024
+R05_MASBATE,1700712,Masbate City,Masbate,Region V (Bicol Region),Province,12.371690,123.624940,910079,2024
+R05_SORSOGON,1685755,Sorsogon City,Sorsogon,Region V (Bicol Region),Province,12.973890,123.993330,844122,2024
+R06_AKLAN,1709632,Kalibo,Aklan,Region VI (Western Visayas),Province,11.708600,122.364800,629082,2024
+R06_ANTIQUE,1689540,San Jose de Buenavista,Antique,Region VI (Western Visayas),Province,10.745000,121.941500,641322,2024
+R06_CAPIZ,1691444,Roxas City,Capiz,Region VI (Western Visayas),Province,11.585280,122.751110,833824,2024
+R06_GUIMARAS,1710116,Jordan,Guimaras,Region VI (Western Visayas),Province,10.658360,122.596300,192475,2024
+R06_ILOILO,1711005,Iloilo City,Iloilo,Region VI (Western Visayas),Province + HUC Combined,10.696940,122.564440,2549328,2024
+NIR_NEGROS_OCCIDENTAL,1729564,Bacolod,Negros Occidental,Negros Island Region (NIR),Province + HUC Combined,10.666670,122.950000,3296062,2024
+NIR_NEGROS_ORIENTAL,1714201,Dumaguete,Negros Oriental,Negros Island Region (NIR),Province,9.306460,123.307690,1486507,2024
+NIR_SIQUIJOR,1686066,Siquijor,Siquijor,Negros Island Region (NIR),Province,9.214200,123.515000,107057,2024
+R07_BOHOL,1684497,Tagbilaran,Bohol,Region VII (Central Visayas),Province,9.655560,123.852190,1404668,2024
+R07_CEBU,1717512,Cebu City,Cebu,Region VII (Central Visayas),Province + HUC Combined,10.316720,123.890710,5194795,2024
+R08_BILIRAN,1697879,Naval,Biliran,Region VIII (Eastern Visayas),Province,11.560560,124.397500,183674,2024
+R08_EASTERN_SAMAR,1723893,Borongan,Eastern Samar,Region VIII (Eastern Visayas),Province,11.608060,125.431940,471669,2024
+R08_LEYTE,1684712,Tacloban,Leyte,Region VIII (Eastern Visayas),Province + HUC Combined,11.243330,125.004720,2073546,2024
+R08_NORTHERN_SAMAR,1717926,Catarman,Northern Samar,Region VIII (Eastern Visayas),Province,12.498900,124.637700,642854,2024
+R08_SAMAR,1717911,Catbalogan,Samar,Region VIII (Eastern Visayas),Province,11.775280,124.886110,804656,2024
+R08_SOUTHERN_LEYTE,1704758,Maasin,Southern Leyte,Region VIII (Eastern Visayas),Province,10.132720,124.840820,433844,2024
+R09_ZAMBOANGA_DEL_NORTE,1714674,Dipolog,Zamboanga del Norte,Region IX (Zamboanga Peninsula),Province,8.566970,123.334710,1065769,2024
+R09_ZAMBOANGA_DEL_SUR,1696710,Pagadian,Zamboanga del Sur,Region IX (Zamboanga Peninsula),Province + HUC Combined,7.825700,123.437000,2050097,2024
+R09_ZAMBOANGA_SIBUGAY,1710612,Ipil,Zamboanga Sibugay,Region IX (Zamboanga Peninsula),Province,7.784440,122.586110,660340,2024
+R09_SULU,1710141,Jolo,Sulu,Region IX (Zamboanga Peninsula),Province,6.052220,121.002220,1141115,2024
+R10_BUKIDNON,1702934,Malaybalay,Bukidnon,Region X (Northern Mindanao),Province,8.157500,125.127780,1598790,2024
+R10_CAMIGUIN,1702348,Mambajao,Camiguin,Region X (Northern Mindanao),Province,9.250400,124.715600,94770,2024
+R10_LANAO_DEL_NORTE,1681149,Tubod,Lanao del Norte,Region X (Northern Mindanao),Province + HUC Combined,8.055500,123.790400,1128678,2024
+R10_MISAMIS_OCCIDENTAL,1697006,Oroquieta,Misamis Occidental,Region X (Northern Mindanao),Province,8.485900,123.804800,620686,2024
+R10_MISAMIS_ORIENTAL,1721080,Cagayan de Oro,Misamis Oriental,Region X (Northern Mindanao),Province + HUC Combined,8.482220,124.647220,1723619,2024
+R11_DAVAO_DE_ORO,1698887,Nabunturan,Davao de Oro,Region XI (Davao Region),Province,7.607780,125.966390,782265,2024
+R11_DAVAO_DEL_NORTE,1684269,Tagum,Davao del Norte,Region XI (Davao Region),Province,7.447500,125.804600,1131841,2024
+R11_DAVAO_DEL_SUR,1715348,Davao City,Davao del Sur,Region XI (Davao Region),Province + HUC Combined,7.073060,125.612780,2545105,2024
+R11_DAVAO_OCCIDENTAL,1702649,Malita,Davao Occidental,Region XI (Davao Region),Province,6.415000,125.611670,317300,2024
+R11_DAVAO_ORIENTAL,1700360,Mati,Davao Oriental,Region XI (Davao Region),Province,6.955080,126.216550,589126,2024
+R12_COTABATO,1708824,Kidapawan,Cotabato,Region XII (SOCCSKSARGEN),Province + Special Area Combined,7.008330,125.089440,1499445,2024
+R12_SARANGANI,1731744,Alabel,Sarangani,Region XII (SOCCSKSARGEN),Province,6.101790,125.290480,580384,2024
+R12_SOUTH_COTABATO,1708522,Koronadal,South Cotabato,Region XII (SOCCSKSARGEN),Province + HUC Combined,6.503060,124.846940,1726934,2024
+R12_SULTAN_KUDARAT,1710470,Isulan,Sultan Kudarat,Region XII (SOCCSKSARGEN),Province,6.629440,124.605000,862011,2024
+R13_AGUSAN_DEL_NORTE,1722186,Butuan,Agusan del Norte,Region XIII (Caraga),Province + HUC Combined,8.949170,125.543610,787495,2024
+R13_AGUSAN_DEL_SUR,1692747,Prosperidad,Agusan del Sur,Region XIII (Caraga),Province,8.580000,125.896390,737524,2024
+R13_DINAGAT_ISLANDS,1689549,San Jose,Dinagat Islands,Region XIII (Caraga),Province,10.180000,125.568330,120330,2024
+R13_SURIGAO_DEL_NORTE,1685218,Surigao City,Surigao del Norte,Region XIII (Caraga),Province,9.789000,125.495000,564031,2024
+R13_SURIGAO_DEL_SUR,1683302,Tandag,Surigao del Sur,Region XIII (Caraga),Province,9.078330,126.198610,646121,2024
+BARMM_BASILAN,1707761,Lamitan,Basilan,Bangsamoro Autonomous Region In Muslim Mindanao (BARMM),Province + Special Area Combined,6.650200,122.129520,692435,2024
+BARMM_LANAO_DEL_SUR,1701053,Marawi,Lanao del Sur,Bangsamoro Autonomous Region In Muslim Mindanao (BARMM),Province,8.003400,124.283950,1367024,2024
+BARMM_MAGUINDANAO_DEL_NORTE,1714781,Datu Odin Sinsuat,Maguindanao del Norte,Bangsamoro Autonomous Region In Muslim Mindanao (BARMM),Province,7.169850,124.208360,1124013,2024
+BARMM_MAGUINDANAO_DEL_SUR,1722818,Buluan,Maguindanao del Sur,Bangsamoro Autonomous Region In Muslim Mindanao (BARMM),Province,6.720280,124.801940,813004,2024
+BARMM_TAWI_TAWI,1724088,Bongao,Tawi-Tawi,Bangsamoro Autonomous Region In Muslim Mindanao (BARMM),Province,5.029170,119.773060,478126,2024

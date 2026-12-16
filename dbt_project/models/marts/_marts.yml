@@ -1,0 +1,93 @@
+version: 2
+
+models:
+  - name: dim_locations
+    description: "Dimension table of all 83 Philippine provincial units (82 provinces + Metro Manila NCR) with PSA 2024 Census population and GeoNames-verified coordinates."
+    columns:
+      - name: location_id
+        tests:
+          - unique
+          - not_null
+      - name: geoname_id
+        tests:
+          - unique
+          - not_null
+      - name: city
+        tests:
+          - not_null
+      - name: province
+        tests:
+          - not_null
+      - name: region
+        tests:
+          - not_null
+      - name: population
+        tests:
+          - not_null
+
+  - name: fct_earthquakes
+    description: "Event-level earthquake fact table enriched with nearest Philippine provincial unit via SQL Haversine distance."
+    columns:
+      - name: event_id
+        tests:
+          - unique
+          - not_null
+      - name: occurred_at_pht
+        tests:
+          - not_null
+      - name: event_date_pht
+        tests:
+          - not_null
+      - name: magnitude_category
+        tests:
+          - not_null
+          - accepted_values:
+              values:
+                - "Minor (<4.0)"
+                - "Light (4.0-4.9)"
+                - "Moderate (5.0-5.9)"
+                - "Strong (6.0+)"
+                - "Unknown"
+      - name: nearest_location_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_locations')
+              field: location_id
+      - name: distance_to_nearest_km
+        tests:
+          - not_null
+      - name: proximity_band
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["near", "regional", "offshore_far"]
+
+  - name: mart_daily_location_hazards
+    description: >
+      Unified daily Star Schema mart (1 row per location per PHT date) combining
+      Open-Meteo weather metrics with nearby USGS seismic activity (<= 125 km) and
+      compound hazard flags. Joins to dim_locations on location_id for province,
+      region, and PSA 2024 population without duplicating semi-additive population rows.
+    columns:
+      - name: hazard_date
+        tests:
+          - not_null
+      - name: location_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_locations')
+              field: location_id
+      - name: is_heavy_rainfall
+        tests:
+          - not_null
+      - name: quake_count
+        tests:
+          - not_null
+      - name: has_nearby_quake
+        tests:
+          - not_null
+      - name: is_compound_hazard_day
+        tests:
+          - not_null

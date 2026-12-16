@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: stg_usgs_earthquakes
+    description: "Cleaned and typed USGS earthquake events converted to Philippine Standard Time (Asia/Manila)."
+    columns:
+      - name: event_id
+        tests:
+          - unique
+          - not_null
+      - name: occurred_at_pht
+        tests:
+          - not_null
+      - name: event_date_pht
+        tests:
+          - not_null
+      - name: latitude
+        tests:
+          - not_null
+      - name: longitude
+        tests:
+          - not_null
+
+  - name: stg_open_meteo_weather
+    description: "Cleaned and typed daily weather observations across 83 Philippine provincial units (Asia/Manila calendar dates)."
+    columns:
+      - name: location_id
+        tests:
+          - not_null
+      - name: weather_date
+        tests:
+          - not_null
+      - name: data_source_type
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["archive", "forecast"]
